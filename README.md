@@ -11,6 +11,8 @@
 
 > 本项目由夏日版修改器移植而来，目前是基础功能 demo，后续再按冬日新增系统继续扩充。
 
+![冬日狂想曲修改器 界面预览](preview.png)
+
 ## 功能
 
 ### 实时修改（内存修改，立即生效）
@@ -99,6 +101,7 @@ pyinstaller WinterMemoriesTrainer.spec
 | `dump_save_vars.mjs` | 读取存档变量值，方便核对变量表 |
 | `start_trainer_gui.bat` | 双击启动入口（自动请求管理员权限） |
 | `WINTER_CHANGES.md` | 夏日 → 冬日系统差异与变量对照 |
+| `preview.png` | 界面预览图 |
 
 ## 注意
 
